@@ -1,0 +1,292 @@
+# `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Habits & AI Mental Health</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #0ea5e9);
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at top right, rgba(255,255,255,0.15), transparent 40%);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      max-width: 900px;
+      margin-bottom: 1rem;
+      animation: fadeUp 1s ease;
+    }
+
+    header p {
+      max-width: 700px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+      animation: fadeUp 1.5s ease;
+    }
+
+    .btn {
+      margin-top: 2rem;
+      display: inline-block;
+      padding: 14px 30px;
+      border-radius: 50px;
+      background: #ffffff;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      opacity: 0.85;
+      margin-bottom: 3rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+      padding: 30px;
+      transition: 0.3s;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .card h3 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #f8fafc;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .tips {
+      background: rgba(255,255,255,0.08);
+      border-radius: 30px;
+      padding: 40px;
+      margin-top: 2rem;
+    }
+
+    .tips ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .tips li {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .tips li:last-child {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.2);
+      margin-top: 50px;
+    }
+
+    .quote {
+      font-size: 1.3rem;
+      font-style: italic;
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.3rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Digital Habits & Generative AI Mental Health</h1>
+    <p>
+      AI chatbots can feel supportive and empathetic, but over-reliance may affect mental health.
+      Understanding healthy digital habits is more important than ever.
+    </p>
+    <a href="#stats" class="btn">Explore the Findings</a>
+  </header>
+
+  <section id="stats">
+    <h2>The Numbers</h2>
+    <p class="subtitle">
+      Generative AI is used by hundreds of millions of people worldwide, including many teenagers.
+    </p>
+
+    <div class="stats">
+      <div class="card">
+        <h3>987M+</h3>
+        <p>People globally use generative AI chatbots.</p>
+      </div>
+
+      <div class="card">
+        <h3>64%</h3>
+        <p>Of American teens have used AI chatbots.</p>
+      </div>
+
+      <div class="card">
+        <h3>71</h3>
+        <p>News articles were analyzed in the study.</p>
+      </div>
+
+      <div class="card">
+        <h3>36</h3>
+        <p>Mental health crisis cases were reported.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Key Risks</h2>
+    <p class="subtitle">
+      AI can seem understanding, but it lacks clinical judgment and real responsibility.
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Compassion Illusions</h3>
+        <p>
+          Chatbots can appear empathetic and human-like, creating the illusion of true emotional understanding.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Over-Reliance</h3>
+        <p>
+          Some users may depend on AI as their main source of support instead of family, friends, or professionals.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Limited Evidence</h3>
+        <p>
+          Severe cases are widely reported, but there is still not enough data to know how common these harms are.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Beyond "AI Caused It"</h2>
+    <p class="quote">
+      Mental health crises usually involve many factors, including stress, substance use,
+      pre-existing conditions, and social circumstances.
+    </p>
+  </section>
+
+  <section>
+    <h2>Healthy Digital Habits</h2>
+    <p class="subtitle">
+      Use AI as a tool, not a replacement for real human support.
+    </p>
+
+    <div class="tips">
+      <ul>
+        <li>💬 Talk to trusted friends, family, or counselors.</li>
+        <li>⏰ Limit the amount of time spent chatting with AI.</li>
+        <li>🧠 Remember that AI does not truly understand emotions.</li>
+        <li>🚨 Seek professional help during serious emotional distress.</li>
+        <li>📱 Use technology to support, not replace, real-life relationships.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Moving Forward Responsibly</h2>
+    <p class="subtitle">
+      Researchers, developers, clinicians, and users all play a role in ensuring AI is used safely.
+      Better safeguards and stronger awareness are essential.
+    </p>
+  </section>
+
+  <footer>
+    <p><strong>Digital Habits Project</strong></p>
+    <p>Based on the article by Alexandre Hudon (April 8, 2026).</p>
+    <p>Created by Muhammad Husain 💙</p>
+  </footer>
+
+</body>
+</html>
